@@ -6,7 +6,7 @@
   import LogOutIcon from '@lucide/svelte/icons/log-out';
   import SettingsIcon from '@lucide/svelte/icons/settings';
   import { goto } from '$app/navigation';
-  import type { SidebarUserInfo } from './types';
+  import type { SidebarUserInfo } from './types.js';
   import { Skeleton } from '#lib/components/ui/skeleton/index.js';
 
   interface Props {

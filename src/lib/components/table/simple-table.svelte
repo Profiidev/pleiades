@@ -7,7 +7,7 @@
     type TableColumnDef,
     type TableRow,
     createTable
-  } from '../table/helpers.svelte';
+  } from '../table/helpers.svelte.js';
   import Table from '../table/base-table.svelte';
   import type { RowData } from '@tanstack/svelte-table';
   import { toast } from 'svelte-sonner';
