@@ -1,9 +1,9 @@
 <script lang="ts">
-  import { cn } from '../../../blocks/utils.js';
+  import { cn } from '../../../blocks/utils.ts';
   import StarHalfIcon from '@lucide/svelte/icons/star-half';
   import StarIcon from '@lucide/svelte/icons/star';
   import { RatingGroup } from 'bits-ui';
-  import type { StarRatingStarProps } from '#lib/components/ui-extra/star-rating/types.js';
+  import type { StarRatingStarProps } from './types.ts';
 
   let { index, state, class: className }: StarRatingStarProps = $props();
 </script>

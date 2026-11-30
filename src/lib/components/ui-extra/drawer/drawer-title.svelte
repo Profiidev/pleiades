@@ -1,6 +1,6 @@
 <script lang="ts">
   import { Drawer as DrawerPrimitive } from 'vaul-svelte';
-  import { cn } from '../../../blocks/utils.js';
+  import { cn } from '../../../blocks/utils.ts';
 
   let {
     ref = $bindable(null),

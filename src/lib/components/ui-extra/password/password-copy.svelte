@@ -1,8 +1,8 @@
 <script lang="ts">
-  import { CopyButton } from '#lib/components/ui-extra/copy-button/index.js';
-  import type { PasswordCopyButtonProps } from '#lib/components/ui-extra/password/types.js';
-  import { cn } from '../../../blocks/utils.js';
-  import { usePasswordCopy } from '#lib/components/ui-extra/password/password.svelte.js';
+  import { CopyButton } from '../copy-button/index.ts';
+  import type { PasswordCopyButtonProps } from './types.ts';
+  import { cn } from '../../../blocks/utils.ts';
+  import { usePasswordCopy } from './password.svelte.ts';
 
   let {
     ref = $bindable(null),

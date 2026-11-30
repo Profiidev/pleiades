@@ -1,9 +1,9 @@
 <script lang="ts">
   import { box } from 'svelte-toolbelt';
-  import { useEmojiPickerSkinToneSelector } from '#lib/components/ui-extra/emoji-picker/emoji-picker.svelte.js';
-  import type { EmojiPickerSkinProps } from '#lib/components/ui-extra/emoji-picker/types.js';
+  import { useEmojiPickerSkinToneSelector } from './emoji-picker.svelte.ts';
+  import type { EmojiPickerSkinProps } from './types.ts';
   import Button, { type ButtonProps } from '../../../blocks/button.svelte';
-  import { cn } from '../../../blocks/utils.js';
+  import { cn } from '../../../blocks/utils.ts';
 
   let {
     previewEmoji = '👋',

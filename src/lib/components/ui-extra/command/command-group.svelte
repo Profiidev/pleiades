@@ -1,6 +1,6 @@
 <script lang="ts">
   import { Command as CommandPrimitive, useId } from 'bits-ui';
-  import { cn } from '../../../blocks/utils.js';
+  import { cn } from '../../../blocks/utils.ts';
 
   let {
     ref = $bindable(null),

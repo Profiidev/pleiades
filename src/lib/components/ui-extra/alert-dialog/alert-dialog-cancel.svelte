@@ -4,8 +4,8 @@
     buttonVariants,
     type ButtonVariant,
     type ButtonSize
-  } from '#lib/components/ui-extra/button/index.js';
-  import { cn } from '../../../blocks/utils.js';
+  } from '../button/index.ts';
+  import { cn } from '../../../blocks/utils.ts';
 
   let {
     ref = $bindable(null),

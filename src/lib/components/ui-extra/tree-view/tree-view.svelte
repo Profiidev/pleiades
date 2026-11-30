@@ -1,6 +1,6 @@
 <script lang="ts">
-  import { cn } from '../../../blocks/utils.js';
-  import type { TreeViewRootProps } from '#lib/components/ui-extra/tree-view/types.js';
+  import { cn } from '../../../blocks/utils.ts';
+  import type { TreeViewRootProps } from './types.ts';
 
   let { children, class: className }: TreeViewRootProps = $props();
 </script>

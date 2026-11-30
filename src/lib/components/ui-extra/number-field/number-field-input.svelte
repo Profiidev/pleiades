@@ -1,7 +1,7 @@
 <script lang="ts">
-  import { cn } from '../../../blocks/utils.js';
-  import { useNumberFieldInput } from '#lib/components/ui-extra/number-field/number-field.svelte.js';
-  import type { NumberFieldInputProps } from '#lib/components/ui-extra/number-field/types.js';
+  import { cn } from '../../../blocks/utils.ts';
+  import { useNumberFieldInput } from './number-field.svelte.ts';
+  import type { NumberFieldInputProps } from './types.ts';
 
   let {
     ref = $bindable(null),

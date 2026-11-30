@@ -1,9 +1,6 @@
 <script lang="ts" module>
-  import type { WithoutChild } from '../../../blocks/utils.js';
-  import type {
-    ButtonSize,
-    ButtonVariant
-  } from '#lib/components/ui-extra/button/index.js';
+  import type { WithoutChild } from '../../../blocks/utils.ts';
+  import type { ButtonSize, ButtonVariant } from '../button/index.ts';
 
   export type SplitButtonSelectTriggerProps =
     WithoutChild<SelectPrimitive.TriggerProps> & {
@@ -14,9 +11,9 @@
 
 <script lang="ts">
   import { Select as SelectPrimitive } from 'bits-ui';
-  import { cn } from '../../../blocks/utils.js';
-  import { buttonVariants } from '#lib/components/ui-extra/button/index.js';
-  import { useSplitButtonRootCtx } from '#lib/components/ui-extra/split-button/split-button.svelte.js';
+  import { cn } from '../../../blocks/utils.ts';
+  import { buttonVariants } from '../button/index.ts';
+  import { useSplitButtonRootCtx } from './split-button.svelte.ts';
   import ChevronDownIcon from '@lucide/svelte/icons/chevron-down';
 
   let {

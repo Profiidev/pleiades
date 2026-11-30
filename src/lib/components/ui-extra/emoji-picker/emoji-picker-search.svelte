@@ -1,8 +1,8 @@
 <script lang="ts">
   import SearchIcon from '@lucide/svelte/icons/search';
   import { Command as CommandPrimitive } from 'bits-ui';
-  import type { EmojiPickerSearchProps } from '#lib/components/ui-extra/emoji-picker/types.js';
-  import { useEmojiPickerInput } from '#lib/components/ui-extra/emoji-picker/emoji-picker.svelte.js';
+  import type { EmojiPickerSearchProps } from './types.ts';
+  import { useEmojiPickerInput } from './emoji-picker.svelte.ts';
   import { box } from 'svelte-toolbelt';
 
   let {

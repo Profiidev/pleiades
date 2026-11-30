@@ -11,7 +11,7 @@
 </script>
 
 <script lang="ts">
-  import { cn } from '../../../blocks/utils.js';
+  import { cn } from '../../../blocks/utils.ts';
 
   let { children, class: className, contentClass }: WindowProps = $props();
 </script>

@@ -8,7 +8,7 @@
 </script>
 
 <script lang="ts">
-  import * as Command from '#lib/components/ui-extra/command/index.js';
+  import * as Command from '../command/index.ts';
   import { parseDate } from 'yeezy-dates';
 
   let {

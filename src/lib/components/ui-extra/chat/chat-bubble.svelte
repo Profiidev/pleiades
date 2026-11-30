@@ -1,6 +1,6 @@
 <script lang="ts">
-  import type { ChatBubbleProps } from '#lib/components/ui-extra/chat/types.js';
-  import { cn } from '../../../blocks/utils.js';
+  import type { ChatBubbleProps } from './types.ts';
+  import { cn } from '../../../blocks/utils.ts';
 
   let {
     ref = $bindable(null),

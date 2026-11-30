@@ -17,7 +17,7 @@
 
 <script lang="ts">
   import Button, { sizeMap } from '../../../blocks/button.svelte';
-  import { cn } from '../../../blocks/utils';
+  import { cn } from '../../../blocks/utils.ts';
   import { cubicInOut } from 'svelte/easing';
   import { Tween } from 'svelte/motion';
 

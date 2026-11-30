@@ -1,8 +1,8 @@
 <script lang="ts">
-  import * as Dialog from '#lib/components/ui-extra/dialog/index.js';
-  import { cn } from '../../../blocks/utils.js';
-  import { useImageCropperDialog } from '#lib/components/ui-extra/image-cropper/image-cropper.svelte.js';
-  import type { ImageCropperDialogProps } from '#lib/components/ui-extra/image-cropper/types.js';
+  import * as Dialog from '../dialog/index.ts';
+  import { cn } from '../../../blocks/utils.ts';
+  import { useImageCropperDialog } from './image-cropper.svelte.ts';
+  import type { ImageCropperDialogProps } from './types.ts';
 
   let {
     children,

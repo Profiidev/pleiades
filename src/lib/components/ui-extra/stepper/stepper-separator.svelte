@@ -1,7 +1,7 @@
 <script lang="ts">
-  import { cn } from '../../../blocks/utils';
+  import { cn } from '../../../blocks/utils.ts';
   import type { HTMLAttributes } from 'svelte/elements';
-  import { useStepperSeparator } from '#lib/components/ui-extra/stepper/stepper.svelte.js';
+  import { useStepperSeparator } from './stepper.svelte.ts';
 
   let {
     class: className,

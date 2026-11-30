@@ -1,11 +1,11 @@
 <script lang="ts">
   import { Dialog as DialogPrimitive } from 'bits-ui';
-  import DialogPortal from '#lib/components/ui-extra/dialog/dialog-portal.svelte';
+  import DialogPortal from './dialog-portal.svelte';
   import type { Snippet } from 'svelte';
-  import * as Dialog from '#lib/components/ui-extra/dialog/index.js';
-  import { cn, type WithoutChildrenOrChild } from '../../../blocks/utils.js';
+  import * as Dialog from './index.ts';
+  import { cn, type WithoutChildrenOrChild } from '../../../blocks/utils.ts';
   import type { ComponentProps } from 'svelte';
-  import { Button } from '#lib/components/ui-extra/button/index.js';
+  import { Button } from '../button/index.ts';
   import XIcon from '@lucide/svelte/icons/x';
 
   let {

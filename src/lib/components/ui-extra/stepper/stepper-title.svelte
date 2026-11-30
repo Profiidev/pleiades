@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { cn } from '../../../blocks/utils';
+  import { cn } from '../../../blocks/utils.ts';
   import type { HTMLAttributes } from 'svelte/elements';
 
   let {

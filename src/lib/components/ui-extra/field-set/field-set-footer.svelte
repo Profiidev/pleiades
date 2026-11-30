@@ -1,6 +1,6 @@
 <script lang="ts">
-  import { cn } from '../../../blocks/utils.js';
-  import type { FieldSetFooterProps } from '#lib/components/ui-extra/field-set/types.js';
+  import { cn } from '../../../blocks/utils.ts';
+  import type { FieldSetFooterProps } from './types.ts';
 
   let {
     ref = $bindable(null),

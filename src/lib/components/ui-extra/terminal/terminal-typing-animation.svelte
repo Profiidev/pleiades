@@ -1,9 +1,9 @@
 <script lang="ts">
-  import { cn } from '../../../blocks/utils.js';
+  import { cn } from '../../../blocks/utils.ts';
   import { onDestroy } from 'svelte';
-  import { useAnimation } from '#lib/components/ui-extra/terminal/terminal.svelte.js';
-  import type { TerminalAnimationProps } from '#lib/components/ui-extra/terminal/types.js';
-  import { typewriter } from '../../../blocks/typewriter.svelte';
+  import { useAnimation } from './terminal.svelte.ts';
+  import type { TerminalAnimationProps } from './types.ts';
+  import { typewriter } from '../../../blocks/typewriter.svelte.ts';
   import { box } from 'svelte-toolbelt';
 
   let {

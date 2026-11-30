@@ -4,9 +4,9 @@
     buttonVariants,
     type ButtonVariant,
     type ButtonSize
-  } from '#lib/components/ui-extra/button/index.js';
-  import { cn } from '../../../blocks/utils.js';
-  import { Spinner } from '#lib/components/ui-extra/spinner/index.js';
+  } from '../button/index.ts';
+  import { cn } from '../../../blocks/utils.ts';
+  import { Spinner } from '../spinner/index.ts';
 
   let {
     ref = $bindable(null),

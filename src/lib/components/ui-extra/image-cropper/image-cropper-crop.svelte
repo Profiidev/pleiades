@@ -1,6 +1,6 @@
 <script lang="ts">
   import Button, { type ButtonProps } from '../../../blocks/button.svelte';
-  import { useImageCropperCrop } from '#lib/components/ui-extra/image-cropper/image-cropper.svelte.js';
+  import { useImageCropperCrop } from './image-cropper.svelte.ts';
   import CropIcon from '@lucide/svelte/icons/crop';
 
   let {

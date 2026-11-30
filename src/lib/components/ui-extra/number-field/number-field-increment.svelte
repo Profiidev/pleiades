@@ -1,9 +1,9 @@
 <script lang="ts">
   import PlusIcon from '@lucide/svelte/icons/plus';
   import Button from '../../../blocks/button.svelte';
-  import { useNumberFieldButton } from '#lib/components/ui-extra/number-field/number-field.svelte.js';
-  import type { NumberFieldButtonProps } from '#lib/components/ui-extra/number-field/types.js';
-  import { cn } from '../../../blocks/utils';
+  import { useNumberFieldButton } from './number-field.svelte.ts';
+  import type { NumberFieldButtonProps } from './types.ts';
+  import { cn } from '../../../blocks/utils.ts';
   import { box } from 'svelte-toolbelt';
   import { onDestroy } from 'svelte';
 

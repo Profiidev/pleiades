@@ -1,7 +1,7 @@
 <script lang="ts">
-  import { useModalSub } from '#lib/components/ui-extra/modal/modal.svelte.js';
-  import * as Dialog from '#lib/components/ui-extra/dialog/index.js';
-  import * as Drawer from '#lib/components/ui-extra/drawer/index.js';
+  import { useModalSub } from './modal.svelte.ts';
+  import * as Dialog from '../dialog/index.ts';
+  import * as Drawer from '../drawer/index.ts';
   import type { DialogDescriptionProps } from 'bits-ui';
 
   const modal = useModalSub();

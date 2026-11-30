@@ -1,8 +1,8 @@
 <script lang="ts">
-  import { cn } from '../../../blocks/utils.js';
-  import type { TagsInputProps } from '#lib/components/ui-extra/tags-input/types.js';
-  import TagsInputTag from '#lib/components/ui-extra/tags-input/tags-input-tag.svelte';
-  import TagsInputSuggestion from '#lib/components/ui-extra/tags-input/tags-input-suggestion.svelte';
+  import { cn } from '../../../blocks/utils.ts';
+  import type { TagsInputProps } from './types.ts';
+  import TagsInputTag from './tags-input-tag.svelte';
+  import TagsInputSuggestion from './tags-input-suggestion.svelte';
   import { untrack } from 'svelte';
 
   const defaultValidate: TagsInputProps['validate'] = (val, tags) => {

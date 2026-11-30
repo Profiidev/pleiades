@@ -21,10 +21,10 @@
 </script>
 
 <script lang="ts" generics="TagName extends TextElementTagNames">
-  import { cn } from '../../../blocks/utils.js';
+  import { cn } from '../../../blocks/utils.ts';
   import { box } from 'svelte-toolbelt';
-  import { useRenameInput } from '#lib/components/ui-extra/rename/rename.svelte.js';
-  import type { TextElementTagNames } from '#lib/components/ui-extra/rename/types.js';
+  import { useRenameInput } from './rename.svelte.ts';
+  import type { TextElementTagNames } from './types.ts';
 
   const uid = $props.id();
 

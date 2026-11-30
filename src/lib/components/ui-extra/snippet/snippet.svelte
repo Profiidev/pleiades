@@ -1,8 +1,8 @@
 <script lang="ts" module>
-  import { cn } from '../../../blocks/utils.js';
+  import { cn } from '../../../blocks/utils.ts';
   import { tv, type VariantProps } from 'tailwind-variants';
-  import { CopyButton } from '#lib/components/ui-extra/copy-button/index.js';
-  import type { UseClipboard } from '../../../blocks/use-clipboard.svelte';
+  import { CopyButton } from '../copy-button/index.ts';
+  import type { UseClipboard } from '../../../blocks/use-clipboard.svelte.ts';
 
   const style = tv({
     base: 'bg-background relative flex w-full max-w-full min-w-0 flex-col overflow-hidden rounded-md border py-2.5 pr-12 pl-3',

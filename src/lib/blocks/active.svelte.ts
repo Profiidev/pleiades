@@ -19,8 +19,10 @@ export type Options = {
    *  @default false
    */
   isSearch?: boolean;
-  url: Pick<URL, 'pathname' | 'hash'> & {
-    searchParams: Pick<URLSearchParams, 'get'>;
+  url: {
+    pathname: string;
+    hash: string;
+    searchParams: { get(name: string): string | null };
   };
 };
 

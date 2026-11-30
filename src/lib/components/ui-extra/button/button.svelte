@@ -1,5 +1,5 @@
 <script lang="ts" module>
-  import { cn, type WithElementRef } from '../../../blocks/utils.js';
+  import { cn, type WithElementRef } from '../../../blocks/utils.ts';
   import type {
     HTMLAnchorAttributes,
     HTMLButtonAttributes

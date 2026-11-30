@@ -1,11 +1,11 @@
 <script lang="ts">
-  import { cn } from '../../../blocks/utils.js';
+  import { cn } from '../../../blocks/utils.ts';
   import { onMount } from 'svelte';
   import Button from '../../../blocks/button.svelte';
   import ArrowDownIcon from '@lucide/svelte/icons/arrow-down';
   import { scale } from 'svelte/transition';
-  import { UseAutoScroll } from '../../../blocks/use-auto-scroll.svelte.js';
-  import type { ChatListProps } from '#lib/components/ui-extra/chat/types.js';
+  import { UseAutoScroll } from '../../../blocks/use-auto-scroll.svelte.ts';
+  import type { ChatListProps } from './types.ts';
 
   let {
     ref = $bindable(null),

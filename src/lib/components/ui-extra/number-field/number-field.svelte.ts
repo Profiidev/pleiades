@@ -2,7 +2,10 @@ import { Context } from 'runed';
 import type { ReadableBoxedValues, WritableBoxedValues } from 'svelte-toolbelt';
 import type { FormEventHandler } from 'svelte/elements';
 import type { ButtonProps } from '../../../blocks/button.svelte';
-import { useRamp, type UseRampOptions } from '../../../blocks/use-ramp.svelte';
+import {
+  useRamp,
+  type UseRampOptions
+} from '../../../blocks/use-ramp.svelte.ts';
 
 type NumberFieldRootProps = WritableBoxedValues<{
   value: number;

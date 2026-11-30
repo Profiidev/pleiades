@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { SelectContent } from '#lib/components/ui-extra/select/index.js';
+  import { SelectContent } from '../select/index.ts';
   import type { ComponentProps } from 'svelte';
 
   let {

@@ -1,3 +1,3 @@
-import Window from '#lib/components/ui-extra/window/window.svelte';
+import Window from './window.svelte';
 
 export { Window };

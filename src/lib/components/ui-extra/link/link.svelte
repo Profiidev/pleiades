@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { cn } from '../../../blocks/utils.js';
+  import { cn } from '../../../blocks/utils.ts';
   import type { HTMLAnchorAttributes } from 'svelte/elements';
 
   let { children, class: className, ...rest }: HTMLAnchorAttributes = $props();

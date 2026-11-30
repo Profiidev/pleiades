@@ -1,9 +1,9 @@
 <script lang="ts">
-  import * as Avatar from '#lib/components/ui-extra/avatar/index.js';
-  import type { ImageCropperPreviewProps } from '#lib/components/ui-extra/image-cropper/types.js';
-  import { useImageCropperPreview } from '#lib/components/ui-extra/image-cropper/image-cropper.svelte.js';
+  import * as Avatar from '../avatar/index.ts';
+  import type { ImageCropperPreviewProps } from './types.ts';
+  import { useImageCropperPreview } from './image-cropper.svelte.ts';
   import UploadIcon from '@lucide/svelte/icons/upload';
-  import { cn } from '../../../blocks/utils.js';
+  import { cn } from '../../../blocks/utils.ts';
 
   let { child, class: className }: ImageCropperPreviewProps = $props();
 
