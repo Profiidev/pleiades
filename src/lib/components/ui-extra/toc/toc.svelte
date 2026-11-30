@@ -8,9 +8,9 @@
 </script>
 
 <script lang="ts">
-  import type { Heading } from '../../../blocks/use-toc.svelte';
-  import { cn } from '../../../blocks/utils.js';
-  import Self from '#lib/components/ui-extra/toc/toc.svelte';
+  import type { Heading } from '../../../blocks/use-toc.svelte.ts';
+  import { cn } from '../../../blocks/utils.ts';
+  import Self from './toc.svelte';
 
   let { toc, isChild = false, class: className }: TocProps = $props();
 </script>

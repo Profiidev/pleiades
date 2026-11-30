@@ -1,9 +1,9 @@
 <script lang="ts">
   import { box } from 'svelte-toolbelt';
-  import type { EmojiPickerRootProps } from '#lib/components/ui-extra/emoji-picker/types.js';
-  import { useEmojiPicker } from '#lib/components/ui-extra/emoji-picker/emoji-picker.svelte.js';
+  import type { EmojiPickerRootProps } from './types.ts';
+  import { useEmojiPicker } from './emoji-picker.svelte.ts';
   import { Command as CommandPrimitive } from 'bits-ui';
-  import { cn } from '../../../blocks/utils.js';
+  import { cn } from '../../../blocks/utils.ts';
 
   let {
     value = $bindable(''),

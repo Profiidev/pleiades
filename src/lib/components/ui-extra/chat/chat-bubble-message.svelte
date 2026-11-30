@@ -1,7 +1,7 @@
 <script lang="ts">
-  import LoadingDots from '#lib/components/ui-extra/chat/loading-dots.svelte';
-  import { cn } from '../../../blocks/utils.js';
-  import type { ChatBubbleMessageProps } from '#lib/components/ui-extra/chat/types.js';
+  import LoadingDots from './loading-dots.svelte';
+  import { cn } from '../../../blocks/utils.ts';
+  import type { ChatBubbleMessageProps } from './types.ts';
 
   let {
     ref = $bindable(null),

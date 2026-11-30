@@ -1,7 +1,7 @@
 <script lang="ts">
   import { ScrollArea as ScrollAreaPrimitive } from 'bits-ui';
-  import { Scrollbar } from '#lib/components/ui-extra/scroll-area/index.js';
-  import { cn, type WithoutChild } from '../../../blocks/utils.js';
+  import { Scrollbar } from './index.ts';
+  import { cn, type WithoutChild } from '../../../blocks/utils.ts';
 
   let {
     ref = $bindable(null),

@@ -6,9 +6,9 @@
 </script>
 
 <script lang="ts">
-  import CountrySelector from '#lib/components/ui-extra/phone-input/country-selector.svelte';
-  import { type PhoneInputProps } from '#lib/components/ui-extra/phone-input/index.js';
-  import { cn } from '../../../blocks/utils.js';
+  import CountrySelector from './country-selector.svelte';
+  import { type PhoneInputProps } from './index.ts';
+  import { cn } from '../../../blocks/utils.ts';
   import { TelInput, countries } from 'svelte-tel-input';
   import 'svelte-tel-input/styles/flags.css';
   import type { TelInputOptions } from 'svelte-tel-input/types';

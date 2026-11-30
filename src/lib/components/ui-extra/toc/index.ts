@@ -1,3 +1,3 @@
-import Root from '#lib/components/ui-extra/toc/toc.svelte';
+import Root from './toc.svelte';
 
 export { Root };

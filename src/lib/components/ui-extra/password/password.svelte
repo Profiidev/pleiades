@@ -1,8 +1,8 @@
 <script lang="ts">
   import { box } from 'svelte-toolbelt';
-  import { usePassword } from '#lib/components/ui-extra/password/password.svelte.js';
-  import type { PasswordRootProps } from '#lib/components/ui-extra/password/types.js';
-  import { cn } from '../../../blocks/utils.js';
+  import { usePassword } from './password.svelte.ts';
+  import type { PasswordRootProps } from './types.ts';
+  import { cn } from '../../../blocks/utils.ts';
 
   let {
     ref = $bindable(null),

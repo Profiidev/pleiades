@@ -1,6 +1,6 @@
 <script lang="ts">
   import { Select as SelectPrimitive } from 'bits-ui';
-  import { cn, type WithoutChildrenOrChild } from '../../../blocks/utils.js';
+  import { cn, type WithoutChildrenOrChild } from '../../../blocks/utils.ts';
   import ChevronUpIcon from '@lucide/svelte/icons/chevron-up';
 
   let {

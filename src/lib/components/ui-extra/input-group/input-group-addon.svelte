@@ -25,7 +25,7 @@
 </script>
 
 <script lang="ts">
-  import { cn, type WithElementRef } from '../../../blocks/utils.js';
+  import { cn, type WithElementRef } from '../../../blocks/utils.ts';
   import type { HTMLAttributes } from 'svelte/elements';
 
   let {

@@ -1,7 +1,7 @@
 <script lang="ts">
-  import type { EmojiPickerFooterProps } from '#lib/components/ui-extra/emoji-picker/types.js';
-  import { useEmojiPickerFooter } from '#lib/components/ui-extra/emoji-picker/emoji-picker.svelte.js';
-  import { cn } from '../../../blocks/utils.js';
+  import type { EmojiPickerFooterProps } from './types.ts';
+  import { useEmojiPickerFooter } from './emoji-picker.svelte.ts';
+  import { cn } from '../../../blocks/utils.ts';
 
   let {
     class: className,

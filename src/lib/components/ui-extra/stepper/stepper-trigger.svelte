@@ -1,8 +1,8 @@
 <script lang="ts">
   import type { HTMLButtonAttributes } from 'svelte/elements';
-  import { useStepperItemTrigger } from '#lib/components/ui-extra/stepper/stepper.svelte.js';
+  import { useStepperItemTrigger } from './stepper.svelte.ts';
   import { box, type WithElementRef } from 'svelte-toolbelt';
-  import { cn } from '../../../blocks/utils.js';
+  import { cn } from '../../../blocks/utils.ts';
 
   let {
     ref = $bindable(null),

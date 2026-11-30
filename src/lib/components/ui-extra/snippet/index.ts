@@ -1,3 +1,3 @@
-import Snippet from '#lib/components/ui-extra/snippet/snippet.svelte';
+import Snippet from './snippet.svelte';
 
 export { Snippet };

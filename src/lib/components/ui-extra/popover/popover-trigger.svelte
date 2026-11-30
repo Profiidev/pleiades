@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { cn } from '../../../blocks/utils.js';
+  import { cn } from '../../../blocks/utils.ts';
   import { Popover as PopoverPrimitive } from 'bits-ui';
 
   let {

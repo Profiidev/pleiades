@@ -1,7 +1,7 @@
 <script lang="ts">
-  import { cn } from '../../../blocks/utils.js';
-  import { useFileDropZoneDragOverlay } from '#lib/components/ui-extra/file-drop-zone/file-drop-zone.svelte.js';
-  import type { FileDropZoneDragOverlayProps } from '#lib/components/ui-extra/file-drop-zone/types.js';
+  import { cn } from '../../../blocks/utils.ts';
+  import { useFileDropZoneDragOverlay } from './file-drop-zone.svelte.ts';
+  import type { FileDropZoneDragOverlayProps } from './types.ts';
   import UploadIcon from '@lucide/svelte/icons/upload';
   import { Portal } from 'bits-ui';
   import { box, mergeProps } from 'svelte-toolbelt';

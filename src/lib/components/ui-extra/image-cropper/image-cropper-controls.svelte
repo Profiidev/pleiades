@@ -1,6 +1,6 @@
 <script lang="ts">
-  import { cn } from '../../../blocks/utils.js';
-  import type { ImageCropperControlsProps } from '#lib/components/ui-extra/image-cropper/types.js';
+  import { cn } from '../../../blocks/utils.ts';
+  import type { ImageCropperControlsProps } from './types.ts';
 
   let {
     ref = $bindable(null),

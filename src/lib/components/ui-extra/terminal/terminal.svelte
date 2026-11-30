@@ -1,9 +1,9 @@
 <script lang="ts">
-  import { Window } from '#lib/components/ui-extra/window/index.js';
-  import { cn } from '../../../blocks/utils.js';
-  import { useTerminalRoot } from '#lib/components/ui-extra/terminal/terminal.svelte.js';
+  import { Window } from '../window/index.ts';
+  import { cn } from '../../../blocks/utils.ts';
+  import { useTerminalRoot } from './terminal.svelte.ts';
   import { onMount } from 'svelte';
-  import type { TerminalRootProps } from '#lib/components/ui-extra/terminal/types.js';
+  import type { TerminalRootProps } from './types.ts';
   import { box } from 'svelte-toolbelt';
 
   let {

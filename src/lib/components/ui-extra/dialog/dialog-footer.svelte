@@ -1,8 +1,8 @@
 <script lang="ts">
-  import { cn, type WithElementRef } from '../../../blocks/utils.js';
+  import { cn, type WithElementRef } from '../../../blocks/utils.ts';
   import type { HTMLAttributes } from 'svelte/elements';
   import { Dialog as DialogPrimitive } from 'bits-ui';
-  import { Button } from '#lib/components/ui-extra/button/index.js';
+  import { Button } from '../button/index.ts';
 
   let {
     ref = $bindable(null),

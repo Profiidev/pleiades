@@ -1,7 +1,7 @@
 <script lang="ts">
-  import { Root } from '#lib/components/ui-extra/avatar/index.js';
+  import { Root } from '../avatar/index.ts';
   import { Avatar as AvatarPrimitive } from 'bits-ui';
-  import { cn } from '../../../blocks/utils.js';
+  import { cn } from '../../../blocks/utils.ts';
 
   let {
     ref = $bindable(null),

@@ -1,9 +1,9 @@
 <script lang="ts">
-  import { cn } from '../../../blocks/utils.js';
+  import { cn } from '../../../blocks/utils.ts';
   import { box, mergeProps } from 'svelte-toolbelt';
-  import { usePasswordInput } from '#lib/components/ui-extra/password/password.svelte.js';
-  import type { PasswordInputProps } from '#lib/components/ui-extra/password/types.js';
-  import { Input } from '#lib/components/ui-extra/input/index.js';
+  import { usePasswordInput } from './password.svelte.ts';
+  import type { PasswordInputProps } from './types.ts';
+  import { Input } from '../input/index.ts';
 
   let {
     ref = $bindable(null),

@@ -4,9 +4,9 @@
     Dialog as DialogPrimitive
   } from 'bits-ui';
   import type { Snippet } from 'svelte';
-  import Command from '#lib/components/ui-extra/command/command.svelte';
-  import * as Dialog from '#lib/components/ui-extra/dialog/index.js';
-  import { cn, type WithoutChildrenOrChild } from '../../../blocks/utils.js';
+  import Command from './command.svelte';
+  import * as Dialog from '../dialog/index.ts';
+  import { cn, type WithoutChildrenOrChild } from '../../../blocks/utils.ts';
 
   let {
     open = $bindable(false),

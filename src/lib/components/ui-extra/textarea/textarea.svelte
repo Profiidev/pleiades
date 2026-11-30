@@ -3,7 +3,7 @@
     cn,
     type WithElementRef,
     type WithoutChildren
-  } from '../../../blocks/utils.js';
+  } from '../../../blocks/utils.ts';
   import type { HTMLTextareaAttributes } from 'svelte/elements';
 
   let {

@@ -1,8 +1,8 @@
 import type { Snippet } from 'svelte';
 import type { HTMLInputAttributes } from 'svelte/elements';
 import type { ButtonProps } from '../../../blocks/button.svelte';
-import type { UseRampOptions } from '../../../blocks/use-ramp.svelte';
-import type { WithElementRef } from '../../../blocks/utils';
+import type { UseRampOptions } from '../../../blocks/use-ramp.svelte.ts';
+import type { WithElementRef } from '../../../blocks/utils.ts';
 
 export type NumberFieldRootProps = {
   value?: number;

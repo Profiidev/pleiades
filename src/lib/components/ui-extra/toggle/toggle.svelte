@@ -28,7 +28,7 @@
 
 <script lang="ts">
   import { Toggle as TogglePrimitive } from 'bits-ui';
-  import { cn } from '../../../blocks/utils.js';
+  import { cn } from '../../../blocks/utils.ts';
 
   let {
     ref = $bindable(null),

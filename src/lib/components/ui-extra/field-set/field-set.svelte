@@ -1,7 +1,7 @@
 <script lang="ts">
-  import { cn } from '../../../blocks/utils.js';
-  import { fieldSetVariants } from '#lib/components/ui-extra/field-set/index.js';
-  import type { FieldSetRootProps } from '#lib/components/ui-extra/field-set/types.js';
+  import { cn } from '../../../blocks/utils.ts';
+  import { fieldSetVariants } from './index.ts';
+  import type { FieldSetRootProps } from './types.ts';
 
   let {
     ref = $bindable(null),

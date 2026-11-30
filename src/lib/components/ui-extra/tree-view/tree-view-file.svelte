@@ -1,7 +1,7 @@
 <script lang="ts">
   import FileIcon from '@lucide/svelte/icons/file';
-  import { cn } from '../../../blocks/utils.js';
-  import type { TreeViewFileProps } from '#lib/components/ui-extra/tree-view/types.js';
+  import { cn } from '../../../blocks/utils.ts';
+  import type { TreeViewFileProps } from './types.ts';
 
   let {
     name,

@@ -1,6 +1,6 @@
 <script lang="ts">
-  import { cn } from '../../../blocks/utils.js';
-  import { Textarea } from '#lib/components/ui-extra/textarea/index.js';
+  import { cn } from '../../../blocks/utils.ts';
+  import { Textarea } from '../textarea/index.ts';
   import type { ComponentProps } from 'svelte';
 
   let {

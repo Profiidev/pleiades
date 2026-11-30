@@ -24,14 +24,14 @@
 </script>
 
 <script lang="ts">
-  import { cn } from '../../../blocks/utils.js';
+  import { cn } from '../../../blocks/utils.ts';
   import type { Command, Agent } from 'package-manager-detector';
   import { resolveCommand } from 'package-manager-detector/commands';
-  import CopyButton from '#lib/components/ui-extra/copy-button/copy-button.svelte';
+  import CopyButton from '../copy-button/copy-button.svelte';
   import ClipboardIcon from '@lucide/svelte/icons/clipboard';
   import TerminalIcon from '@lucide/svelte/icons/terminal';
-  import * as Tooltip from '#lib/components/ui-extra/tooltip/index.js';
-  import * as Tabs from '#lib/components/ui-extra/tabs/index.js';
+  import * as Tooltip from '../tooltip/index.ts';
+  import * as Tabs from '../tabs/index.ts';
 
   let {
     variant = 'default',

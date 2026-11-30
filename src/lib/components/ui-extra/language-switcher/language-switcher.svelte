@@ -28,9 +28,9 @@
 
 <script lang="ts">
   import GlobeIcon from '@lucide/svelte/icons/globe';
-  import * as DropdownMenu from '#lib/components/ui-extra/dropdown-menu/index.js';
-  import { buttonVariants } from '#lib/components/ui-extra/button/index.js';
-  import { cn } from '../../../blocks/utils.js';
+  import * as DropdownMenu from '../dropdown-menu/index.ts';
+  import { buttonVariants } from '../button/index.ts';
+  import { cn } from '../../../blocks/utils.ts';
 
   let {
     languages = [],

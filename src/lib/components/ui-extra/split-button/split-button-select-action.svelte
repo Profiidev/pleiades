@@ -1,6 +1,6 @@
 <script lang="ts" module>
   import type { Select as SelectPrimitiveNs } from 'bits-ui';
-  import type { WithoutChild } from '../../../blocks/utils.js';
+  import type { WithoutChild } from '../../../blocks/utils.ts';
 
   export type SplitButtonSelectActionProps =
     WithoutChild<SelectPrimitiveNs.ItemProps>;
@@ -8,8 +8,8 @@
 
 <script lang="ts">
   import { Select as SelectPrimitive } from 'bits-ui';
-  import { cn } from '../../../blocks/utils.js';
-  import { useSplitButtonSelectAction } from '#lib/components/ui-extra/split-button/split-button.svelte.js';
+  import { cn } from '../../../blocks/utils.ts';
+  import { useSplitButtonSelectAction } from './split-button.svelte.ts';
   import { box } from 'svelte-toolbelt';
   import CheckIcon from '@lucide/svelte/icons/check';
 

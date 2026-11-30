@@ -1,6 +1,6 @@
 <script lang="ts">
   import type { HTMLAttributes } from 'svelte/elements';
-  import { cn, type WithElementRef } from '../../../blocks/utils.js';
+  import { cn, type WithElementRef } from '../../../blocks/utils.ts';
 
   let {
     ref = $bindable(null),

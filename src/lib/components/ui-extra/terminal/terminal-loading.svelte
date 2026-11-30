@@ -1,9 +1,9 @@
 <script lang="ts">
-  import { cn } from '../../../blocks/utils.js';
+  import { cn } from '../../../blocks/utils.ts';
   import { onDestroy } from 'svelte';
-  import { useAnimation } from '#lib/components/ui-extra/terminal/terminal.svelte.js';
+  import { useAnimation } from './terminal.svelte.ts';
   import { fly } from 'svelte/transition';
-  import type { TerminalLoadingProps } from '#lib/components/ui-extra/terminal/types.js';
+  import type { TerminalLoadingProps } from './types.ts';
   import { box } from 'svelte-toolbelt';
 
   const frames = ['◒', '◐', '◓', '◑'];

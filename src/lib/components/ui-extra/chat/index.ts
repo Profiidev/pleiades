@@ -1,8 +1,8 @@
-import Bubble from '#lib/components/ui-extra/chat/chat-bubble.svelte';
-import BubbleMessage from '#lib/components/ui-extra/chat/chat-bubble-message.svelte';
-import BubbleAvatar from '#lib/components/ui-extra/chat/chat-bubble-avatar.svelte';
-import List from '#lib/components/ui-extra/chat/chat-list.svelte';
-import * as Avatar from '#lib/components/ui-extra/avatar/index.js';
+import Bubble from './chat-bubble.svelte';
+import BubbleMessage from './chat-bubble-message.svelte';
+import BubbleAvatar from './chat-bubble-avatar.svelte';
+import List from './chat-list.svelte';
+import * as Avatar from '../avatar/index.ts';
 
 const BubbleAvatarImage = Avatar.Image;
 const BubbleAvatarFallback = Avatar.Fallback;
@@ -23,4 +23,4 @@ export type {
   ChatBubbleProps,
   ChatBubbleMessagePropsWithoutHTML,
   ChatBubbleMessageProps
-} from '#lib/components/ui-extra/chat/types.js';
+} from './types.ts';
