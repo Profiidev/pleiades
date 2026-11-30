@@ -1,4 +1,4 @@
-import { RequestError, ResponseType } from './types.svelte';
+import { RequestError, ResponseType } from './types.svelte.js';
 
 export interface RequestOptions {
   res_type?: ResponseType;

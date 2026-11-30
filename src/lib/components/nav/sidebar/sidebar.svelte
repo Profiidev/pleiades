@@ -4,7 +4,7 @@
   import SidebarContent from './sidebar-content.svelte';
   import SidebarUser from './sidebar-user.svelte';
   import type { Component, Snippet } from 'svelte';
-  import type { NavGroup, SidebarUserInfo } from './types';
+  import type { NavGroup, SidebarUserInfo } from './types.js';
 
   interface Props {
     user?: SidebarUserInfo;
