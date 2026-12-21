@@ -7,6 +7,8 @@
   export interface Item<T> {
     label: string;
     value: T;
+    /** Shown with its current state, but can not be selected or deselected. */
+    disabled?: boolean;
   }
 </script>
 
@@ -131,6 +133,7 @@
               {#each group.items as item}
                 <Command.Item
                   value={item.label}
+                  disabled={item.disabled}
                   onSelect={() => select(item.value)}
                 >
                   <Check
