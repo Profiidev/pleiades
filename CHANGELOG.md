@@ -1,5 +1,19 @@
 # Changelog
 
+## [1.16.0](https://github.com/Profiidev/pleiades/compare/pleiades-v1.15.0...pleiades-v1.16.0) (2026-12-21)
+
+
+### Features
+
+* **multiselect:** support disabled items ([6e082f4](https://github.com/Profiidev/pleiades/commit/6e082f4ad79b86e1082679c7ffcf5b16ac00b122))
+* **multiselect:** support disabled items ([8b3b14f](https://github.com/Profiidev/pleiades/commit/8b3b14f40781c6b8ccd929e78d71190531223b1c))
+
+
+### Bug Fixes
+
+* use explicit extensions for relative imports in dist ([d8086ae](https://github.com/Profiidev/pleiades/commit/d8086aed394159ac3eda28428745b0c2c2b75a90))
+* use explicit extensions for relative imports in dist ([9065cf7](https://github.com/Profiidev/pleiades/commit/9065cf76293608c5ad1c8a5bfb9cd3013cf97f92))
+
 ## [1.15.0](https://github.com/Profiidev/pleiades/compare/pleiades-v1.14.1...pleiades-v1.15.0) (2026-11-26)
 
 ### Features
