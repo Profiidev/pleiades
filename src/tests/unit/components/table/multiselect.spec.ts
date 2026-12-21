@@ -80,4 +80,23 @@ describe('Multiselect selection', () => {
     fireEvent.click(option);
     await waitFor(() => expect(onSelectChange).toHaveBeenCalledWith(['user']));
   });
+
+  it('keeps disabled items selected while others stay editable', async () => {
+    const onSelectChange = vi.fn();
+    const { getByRole, getByText } = render(Multiselect, {
+      props: {
+        data: [{ ...items[0], disabled: true }, items[1]],
+        label: 'Roles',
+        onSelectChange,
+        selected: ['admin']
+      }
+    });
+    fireEvent.click(getByText('Admin'));
+    const locked = await waitFor(() => getByRole('option', { name: 'Admin' }));
+    expect(locked).toHaveAttribute('aria-disabled', 'true');
+    fireEvent.click(locked);
+    fireEvent.click(getByRole('option', { name: 'User' }));
+    await waitFor(() => expect(onSelectChange).toHaveBeenCalled());
+    expect(onSelectChange.mock.calls).toEqual([[['admin', 'user']]]);
+  });
 });
