@@ -85,17 +85,25 @@
       SPA: true,
       dataType,
       invalidateAll: false,
-      onUpdate: async ({ form, cancel }) => {
-        if (!form.valid) return;
+      // SPA forms have no action result for the page, so update the form directly
+      applyAction: false,
+      onUpdate: async ({ form: result, cancel }) => {
+        if (!result.valid) {
+          // Show the errors, but keep what was typed while the submit was checked
+          result.data = get(form.form);
+          return;
+        }
 
         isLoading = true;
-        let ret = await onsubmit(form.data);
+        let ret = await onsubmit(result.data);
         isLoading = false;
 
         if (ret) {
           if (ret.field) {
             isError = true;
-            setError(form, ret.field as '', ret.error, undefined);
+            // Same as above, typing may go on while onsubmit runs
+            result.data = get(form.form);
+            setError(result, ret.field as '', ret.error, undefined);
           } else {
             if (ret.error !== '') {
               isError = true;
