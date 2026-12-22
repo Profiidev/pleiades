@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.16.1](https://github.com/Profiidev/pleiades/compare/pleiades-v1.16.0...pleiades-v1.16.1) (2026-12-22)
+
+
+### Bug Fixes
+
+* **base-form:** keep input typed while a submit is checked ([1c8faa1](https://github.com/Profiidev/pleiades/commit/1c8faa1c58ce8fc6ee0d1077860bb6108adb682a))
+* **base-form:** keep input typed while a submit is checked ([f415726](https://github.com/Profiidev/pleiades/commit/f415726ad42fc88701163c9bbb32c05000b8b84d))
+
 ## [1.16.0](https://github.com/Profiidev/pleiades/compare/pleiades-v1.15.0...pleiades-v1.16.0) (2026-12-21)
 
 ### Features
