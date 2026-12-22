@@ -120,6 +120,58 @@ describe('BaseForm submission', () => {
     expect(onsubmit).not.toHaveBeenCalled();
   });
 
+  it('keeps input typed while a failed submit is validated', async () => {
+    // A slow check leaves time to type between the submit and its result
+    const slow = z.object({
+      name: z.string().refine(async (value) => {
+        await new Promise((r) => setTimeout(r, 30));
+        return value !== '';
+      })
+    });
+    const onsubmit = vi.fn();
+    const { container, component } = render(BaseForm, {
+      props: { initialValue: { name: '' }, onsubmit, schema: slow }
+    }) as unknown as {
+      container: HTMLElement;
+      component: {
+        getValue: () => { name: string };
+        setValue: (v: { name: string }) => void;
+      };
+    };
+    submitForm(container);
+    await new Promise((r) => setTimeout(r, 5));
+    component.setValue({ name: 'typed' });
+    await new Promise((r) => setTimeout(r, 100));
+    expect(component.getValue().name).toBe('typed');
+    expect(onsubmit).not.toHaveBeenCalled();
+
+    submitForm(container);
+    await waitFor(() =>
+      expect(onsubmit).toHaveBeenCalledWith({ name: 'typed' })
+    );
+  });
+
+  it('keeps input typed while onsubmit runs and returns a field error', async () => {
+    const onsubmit = vi.fn(async () => {
+      await new Promise((r) => setTimeout(r, 30));
+      return { error: 'taken', field: 'name' as const };
+    });
+    const { container, component } = render(BaseForm, {
+      props: { initialValue: { name: 'first' }, onsubmit, schema }
+    }) as unknown as {
+      container: HTMLElement;
+      component: {
+        getValue: () => { name: string };
+        setValue: (v: { name: string }) => void;
+      };
+    };
+    submitForm(container);
+    await waitFor(() => expect(onsubmit).toHaveBeenCalled());
+    component.setValue({ name: 'second' });
+    await new Promise((r) => setTimeout(r, 100));
+    expect(component.getValue().name).toBe('second');
+  });
+
   it('shows an error toast when onsubmit returns a non-field error', async () => {
     const onsubmit = vi.fn(() => ({ error: 'boom' }));
     const { container, getByText } = render(BaseForm, {
