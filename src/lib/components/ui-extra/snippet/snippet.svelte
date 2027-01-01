@@ -47,7 +47,8 @@
       value={content}
       wrap="off"
       spellcheck="false"
-      autocomplete="off"></textarea>
+      autocomplete="off"
+    ></textarea>
   {:else}
     <input
       readonly

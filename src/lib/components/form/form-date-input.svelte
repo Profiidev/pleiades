@@ -79,8 +79,9 @@
             type="single"
             bind:value={date}
             captionLayout="dropdown"
-            weekStartsOn={new Intl.Locale(navigator.language).getWeekInfo()
-              .firstDay}
+            weekStartsOn={
+              new Intl.Locale(navigator.language).getWeekInfo().firstDay
+            }
             onValueChange={(val) => {
               field.set(
                 (val instanceof CalendarDate

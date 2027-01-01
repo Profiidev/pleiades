@@ -74,8 +74,10 @@
         <div class="flex gap-2">
           {#each stages as _, index}
             <Badge
-              class={'flex size-6 rounded-full' +
-                (stage > index ? ' cursor-pointer p-0' : '')}
+              class={
+                'flex size-6 rounded-full' +
+                (stage > index ? ' cursor-pointer p-0' : '')
+              }
               variant={stage === index ? 'default' : 'outline'}
               onclick={() => {
                 if (stage > index) {

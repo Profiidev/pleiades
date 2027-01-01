@@ -14,9 +14,9 @@
   let { isLoading, passkeyClick, passkeyError }: Props = $props();
 </script>
 
-<FieldSeparator class="*:data-[slot=field-separator-content]:bg-card"
-  >Or continue with</FieldSeparator
->
+<FieldSeparator class="*:data-[slot=field-separator-content]:bg-card">
+  Or continue with
+</FieldSeparator>
 <Button
   variant={passkeyError ? 'destructive' : 'outline'}
   type="button"
