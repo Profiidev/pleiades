@@ -22,7 +22,9 @@
   class={cn('flex space-x-2 lg:flex-col lg:space-y-1 lg:space-x-0', className)}
 >
   {#each items as item}
-    {@const isActive = page.url.pathname + page.url.search === item.href}
+    {const isActive = $derived(
+      page.url.pathname + page.url.search === item.href
+    )}
 
     <Button
       href={item.href}

@@ -1,6 +1,7 @@
 <script lang="ts" generics="V extends ZodValidationSchema">
   import type { Component, Snippet } from 'svelte';
   import { get } from 'svelte/store';
+  import { fromAction } from 'svelte/attachments';
   import {
     defaults,
     setError,
@@ -139,7 +140,12 @@
   };
 </script>
 
-<form method="POST" class={cn('grid gap-3', className)} use:enhance {enctype}>
+<form
+  method="POST"
+  class={cn('grid gap-3', className)}
+  {@attach fromAction(enhance)}
+  {enctype}
+>
   {@render children?.({ props: { formData: form, disabled: isLoading } })}
   {@render footer({ defaultBtn: formButton, isLoading, isError })}
 </form>
@@ -171,7 +177,7 @@
   content: string;
   icon?: Component;
 })}
-  {@const prop = { ...props }}
+  {const prop = $derived({ ...props })}
   <FormButton
     class={cn('cursor-pointer', prop.className)}
     type="submit"

@@ -49,7 +49,7 @@
     </Sidebar.Menu>
   </Sidebar.Group>
 {:else}
-  {@const filtered = filteredItems(items, user)}
+  {const filtered = $derived(filteredItems(items, user))}
   {#each filtered as group}
     <Sidebar.Group>
       <Sidebar.GroupLabel>{group.label}</Sidebar.GroupLabel>

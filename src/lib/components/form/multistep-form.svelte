@@ -97,7 +97,7 @@
       <Card.Title>{stages[stage].title}</Card.Title>
     </Card.Header>
     <Card.Content>
-      {@const current = stages[stage]}
+      {const current = $derived(stages[stage])}
       <!-- remount per stage object so a swapped `stages` prop re-applies `data` as initialValue -->
       {#key current}
         <current.content

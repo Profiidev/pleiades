@@ -848,7 +848,7 @@
     "paneforge": "^1.0.0",
     "runed": "^0.38.0",
     "shiki": "^4.0.0",
-    "svelte": "^5.0.0",
+    "svelte": "^5.63.0",
     "svelte-easy-crop": "^5.0.0",
     "svelte-sonner": "^1.0.0",
     "svelte-tel-input": "^4.0.0",
@@ -889,6 +889,6 @@
   },
   "peerDependencies": {
     "@sveltejs/kit": "^3.0.0",
-    "svelte": "^5.0.0"
+    "svelte": "^5.63.0"
   }
 }
