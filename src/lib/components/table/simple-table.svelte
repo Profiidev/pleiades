@@ -1,6 +1,12 @@
 <script
   lang="ts"
-  generics="CV extends ZodValidationSchema, EV extends ZodValidationSchema, DV extends ZodValidationSchema, T extends RowData, CD"
+  generics="
+    CV extends ZodValidationSchema,
+    EV extends ZodValidationSchema,
+    DV extends ZodValidationSchema,
+    T extends RowData,
+    CD
+  "
 >
   import type { Error, FormValue } from '../form/types.js';
   import {

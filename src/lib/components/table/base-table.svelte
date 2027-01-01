@@ -1,6 +1,9 @@
 <script
   lang="ts"
-  generics="T extends RowData, F extends DefaultTableFeatures = DefaultTableFeatures"
+  generics="
+    T extends RowData,
+    F extends DefaultTableFeatures = DefaultTableFeatures
+  "
 >
   import * as Table from '../ui/table/index.js';
   import * as Dropdown from '../ui/dropdown-menu/index.js';
@@ -48,9 +51,11 @@
         placeholder="Filter entries"
         value={(base.getColumn(filterColumn)?.getFilterValue() as string) ?? ''}
         oninput={(e) =>
-          base.getColumn(filterColumn)?.setFilterValue(e.currentTarget.value)}
+          base.getColumn(filterColumn)?.setFilterValue(e.currentTarget.value)
+        }
         onchange={(e) =>
-          base.getColumn(filterColumn)?.setFilterValue(e.currentTarget.value)}
+          base.getColumn(filterColumn)?.setFilterValue(e.currentTarget.value)
+        }
         class="mr-2 max-w-full"
       />
       <Dropdown.Root>
@@ -63,9 +68,9 @@
           {/snippet}
         </Dropdown.Trigger>
         <Dropdown.Content align="end">
-          {#each base
-            .getAllColumns()
-            .filter((col) => col.getCanHide()) as column}
+          {#each
+            base.getAllColumns().filter((col) => col.getCanHide()) as column
+          }
             <Dropdown.CheckboxItem
               class="capitalize"
               bind:checked={() => column.getIsVisible(), () => {}}

@@ -119,9 +119,10 @@
           type="submit"
           variant="destructive"
           loading={dialogState.loading}
-          disabled={dialogState.options?.input &&
-            dialogState.inputText !==
-              dialogState.options.input.confirmationText}
+          disabled={
+            dialogState.options?.input &&
+            dialogState.inputText !== dialogState.options.input.confirmationText
+          }
         >
           {dialogState.options?.confirm?.text ?? 'Delete'}
         </AlertDialog.Action>

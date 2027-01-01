@@ -348,9 +348,11 @@
     aria-expanded={suggestions ? showSuggestions : undefined}
     aria-autocomplete={suggestions ? 'list' : undefined}
     aria-controls={suggestions ? listboxId : undefined}
-    aria-activedescendant={suggestionIndex !== undefined
-      ? `${listboxId}-${suggestionIndex}`
-      : undefined}
+    aria-activedescendant={
+      suggestionIndex !== undefined
+        ? `${listboxId}-${suggestionIndex}`
+        : undefined
+    }
     class="placeholder:text-muted-foreground min-w-16 shrink grow basis-0 border-none bg-transparent px-2 outline-hidden focus:outline-hidden disabled:cursor-not-allowed data-[invalid=true]:text-red-500 md:text-sm"
   />
   {#if showSuggestions}

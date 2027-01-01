@@ -32,7 +32,7 @@
 </script>
 
 <Sidebar.Provider class="h-svh">
-  {@const sidebar = Sidebar.useSidebar()}
+  {const sidebar = $derived(Sidebar.useSidebar())}
   <Sidebar.Root
     collapsible="icon"
     variant="floating"

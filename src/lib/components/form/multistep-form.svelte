@@ -74,8 +74,10 @@
         <div class="flex gap-2">
           {#each stages as _, index}
             <Badge
-              class={'flex size-6 rounded-full' +
-                (stage > index ? ' cursor-pointer p-0' : '')}
+              class={
+                'flex size-6 rounded-full' +
+                (stage > index ? ' cursor-pointer p-0' : '')
+              }
               variant={stage === index ? 'default' : 'outline'}
               onclick={() => {
                 if (stage > index) {
@@ -95,7 +97,7 @@
       <Card.Title>{stages[stage].title}</Card.Title>
     </Card.Header>
     <Card.Content>
-      {@const current = stages[stage]}
+      {const current = $derived(stages[stage])}
       <!-- remount per stage object so a swapped `stages` prop re-applies `data` as initialValue -->
       {#key current}
         <current.content
